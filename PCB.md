@@ -4,7 +4,23 @@ I created a PCB design on EasyEDA. From EasyEDA you can easily export the Gerber
 
 ## Design
 ### Front
-[[PCB_v1_rev002_front.jpg]]
+[[blob/master/img/PCB_v1_rev002_front.jpg]]
 
 ### Back
-[[PCB_v1_rev002_back.jpg]]
+[[blob/master/img/PCB_v1_rev002_back.jpg]]
+
+## Image test
+### 1
+![](img/PCB_v1_rev002_front.jpg)
+
+### 2
+![](blob/master/img/PCB_v1_rev002_front.jpg)
+
+### 3
+![](../img/PCB_v1_rev002_front.jpg)
+
+### 4
+![](/img/PCB_v1_rev002_front.jpg)
+
+### 5
+![](/blob/master/img/PCB_v1_rev002_front.jpg)
