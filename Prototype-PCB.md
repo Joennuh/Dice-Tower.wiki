@@ -2,6 +2,8 @@ One of the methods to build the electrical part of your Dice Tower is by buildin
 
 To create some flexibility in changing things later on it is advisable to also use a 4 x6 prototype PCB to create a detachable module. In that way you can use the 5 x 7 cm prototype board as a base plate where all wires to the leds and trigger gets connected to and the 4 x 6 cm prototype board as an upgradeable logic module.
 
+Photo's of our prototype build of the Dice Tower can be found [at the bottom of this page](#pictures-of-example-prototype-pcb).
+
 ## Materials used in example prototype PCB
 Below are the materials we used in our own Dice Tower project.
 
@@ -73,18 +75,18 @@ Below are photo's of our prototype of the Dice Tower. Click on a picture to view
 | Prototype stacked and powered |
 
 | [![Prototype stacked and not powered (1)](img/prototype/tnprototype_stacked_not_powered_01.jpg)](img/prototype/prototype_stacked_not_powered_01.jpg) | [![Prototype stacked and not powered (2)](img/prototype/tnprototype_stacked_not_powered_02.jpg)](img/prototype/prototype_stacked_not_powered_02.jpg) |
-| --- |
+| --- | --- |
 | Prototype stacked and not powered (1) | Prototype stacked and not powered (2) |
 
 ### Base plate 
 
 | [![Prototype base plate top](img/prototype/tnprototype_base_top.jpg)](img/prototype/prototype_base_top.jpg) | [![Prototype base plate bottom](img/prototype/tnprototype_base_bottom.jpg)](img/prototype/prototype_base_bottom.jpg) |
-| --- |
+| --- | --- |
 | Prototype base plate top | Prototype base plate bottom |
 
 ### Logic module
 
 | [![Prototype logic module top](img/prototype/tnprototype_module_top.jpg)](img/prototype/prototype_module_top.jpg) | [![Prototype logic module bottom](img/prototype/tnprototype_module_bottom.jpg)](img/prototype/prototype_module_bottom.jpg) |
-| --- |
+| --- | --- |
 | Prototype logic module top | Prototype logic module bottom |
 
