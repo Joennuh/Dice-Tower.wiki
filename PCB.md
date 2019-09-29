@@ -6,10 +6,10 @@ The name "The BIG Site" on the PCB design is a kind of pseudonym and [website](h
 
 ## Design
 ### Front
-![Front side of the PCB](img/PCB_v1_rev002_front.jpg)
+![Front side of the PCB](img/PCB/PCB_v1_rev002_front.jpg)
 
 ### Back
-![Back side of the PCB](img/PCB_v1_rev002_back.jpg)
+![Back side of the PCB](img/PCB/PCB_v1_rev002_back.jpg)
 
 ## Materials to match with the PCB
 ### Development board
