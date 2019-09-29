@@ -1,4 +1,3 @@
-# Sketch settings
 This page describes the settings that can be changed in the sketch.
 
 ## Eye leds
