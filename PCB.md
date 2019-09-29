@@ -23,10 +23,11 @@ As long that you do not exceed the following limits you can use any led:
 
 As far as we found the data for it we do use the leds and resistors in the table below. We also specify to which power line it will be connected.
 You might need to recalculate resistor values if you use other leds with other characteristics.
+On our prototype PCB we did use SMD leds with other characteristics and thus also other resistors. Please see our [Prototype PCB page](Prototype-PCB) for more information.
 
 | Amount | Color          | Working voltage | Working current | Function                          | Power | Resistor |
 | -----: | :------------- | :-------------- | :-------------- | :-------------------------------- | :---- | :------- |
-| 2      | red            | 1.9 - 2.1 V     | 20 mA           | Eyes                              | 3.3V  | 100 Ω    |
+| 3      | red            | 1.9 - 2.1 V     | 20 mA           | Eyes & power led                  | 3.3V  | 100 Ω    |
 | 3      | yellow         | 1.9 - 2.1 V     | 20 mA           | Campfire                          | 3.3V  | 100 Ω    |
 | 1      | green          | 1.9 - 2.1 V     | 20 mA           | Configuration / status led        | 3.3V  | 100 Ω    |
 | 20     | cold white     | 3.0 - 3.2 V     | 20 mA           | Lights in the tower               | 5V    | 100 Ω    |
