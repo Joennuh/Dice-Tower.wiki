@@ -2,9 +2,6 @@ One of the methods to build the electrical part of your Dice Tower is by buildin
 
 Tto create some flexibility in changing things later on it is advisable to also use a 4 x6 prototype PCB to create a detachable module. In that way you can use the 5 x 7 cm prototype board as a base plate where all wires to the leds and trigger gets connected to and the 4 x 6 cm prototype board as an upgradeable logic module.
 
-## Example prototype PCB
-Pictures needs to be placed here...
-
 ## Materials used in example prototype PCB
 Below are the materials we used in our own Dice Tower project.
 
@@ -61,3 +58,18 @@ This wires can also be used to create wire bridges between the pins of the Wemos
 To connect the vibration sensor to our prototype PCb we also did use Dupont cables female - female.
 
 Ofcourse you also will need a micro-USB cable to power the board through the Wemos D1 mini.
+
+## Pictures of example prototype PCB
+Below are photo's of our prototype of the Dice Tower. Click on a picture to view the full size photo.
+
+### Total overview
+
+| [![Total overview of prototype](img/prototype/tnprototype_total.jpg)](img/prototype/prototype_total.jpg) |
+| --- |
+| Total overview of prototype |
+
+### Base plate 
+
+| [![Prototype base plate top](img/prototype/tnprototype_base_top.jpg)](img/prototype/prototype_base_top.jpg) | [![Prototype base plate bottom](img/prototype/tnprototype_base_bottom.jpg)](img/prototype/prototype_base_bottom.jpg) |
+| --- |
+| Prototype base plate top | Prototype base plate bottom |
