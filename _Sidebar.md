@@ -1,8 +1,8 @@
-### Home
-[Home](home)
+## Home
+- [Home](home)
 
-### PCB
-[PCB](PCB)
+## PCB
+- [PCB](PCB)
 
-### Sketch
-[Sketch settings](Sketch-settings)
+## Sketch
+- [Sketch settings](Sketch-settings)
