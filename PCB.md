@@ -60,6 +60,12 @@ To connect the vibration sensor to our prototype PCb we also did use Dupont cabl
 Ofcourse you also will need a micro-USB cable to power the board through the Wemos D1 mini.
 
 ## Pictures of example prototype PCB
+Click on the pictures to see the original sized images.
+
 | [![Total overview of prototype](img/prototype/tnprototype_total.jpg)](img/prototype/prototype_total.jpg) |
 | --- |
-| Total overview of prototype |
+| Total overview of the prototype |
+
+| [![Prototype base top](img/prototype/tnprototype_base_bottom.jpg)](img/prototype/prototype_base_top.jpg) | [![Prototype base bottom](img/prototype/tnprototype_base_bottom.jpg)](img/prototype/prototype_base_bottom.jpg) |
+| --- | --- |
+| Prototype base top | Prototype base bottom|
