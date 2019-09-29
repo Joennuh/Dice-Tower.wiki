@@ -1,6 +1,6 @@
 One of the methods to build the electrical part of your Dice Tower is by building a prototype PCB. You will need at least a 5 x 7 cm prototype board.
 
-Tto create some flexibility in changing things later on it is advisable to also use a 4 x6 prototype PCB to create a detachable module. In that way you can use the 5 x 7 cm prototype board as a base plate where all wires to the leds and trigger gets connected to and the 4 x 6 cm prototype board as an upgradeable logic module.
+To create some flexibility in changing things later on it is advisable to also use a 4 x6 prototype PCB to create a detachable module. In that way you can use the 5 x 7 cm prototype board as a base plate where all wires to the leds and trigger gets connected to and the 4 x 6 cm prototype board as an upgradeable logic module.
 
 ## Materials used in example prototype PCB
 Below are the materials we used in our own Dice Tower project.
@@ -35,7 +35,7 @@ You might need to recalculate resistor values if you use other leds with other c
 On our [self designed PCB](PCB) we use other leds and resistors for the continous power led and the configuration led. Please see our [PCB page](PCB).
 
 ### Header pins
-We dis use female heade pins on the base plate and placed in a U form. We did use the same form for the male header pins on the detachable module ends.                                                                                |
+We did use female heade pins on the base plate and placed in a U form. We did use the same form for the male header pins on the detachable module ends.                                                                                |
 
 ### Configuration button
 Any button could do but we chose a sidewards 6 x 6 mm tactile button. Any depth of the button could do but we did use the default one of 5 mm.
@@ -45,7 +45,7 @@ The trigger provides a signal to the D3 pin of the Wemos D1 mini when a dice rol
 
 We have chosen for the SW-18010P vibration sensor of which `DO` connects to the `D3` pin of the Wemos D1 mini, `GND` to `GND` on the Wemos D1 mini and `VCC` to `3V3` on the Wemos D1 mini.
 
-When you use a button or any other electrical object that can short a circuit you can just use `D3` and `GND` on the Wemos D1 mini Polarity doesn't matter in that case.
+When you use a button or any other electrical object that can short a circuit you can just use `D3` and `GND` on the Wemos D1 mini. Polarity doesn't matter in that case.
 
 ### Pin headers
 You could decide to propogate the leds connections with pin headers so you can easily attach and detach led wires to it. Welding wires directly to the leds connections is something I would recommend to save some space in your enclosure.
@@ -55,7 +55,7 @@ To connect the leds from somewhere in the tower to your board you'll also needs 
 
 This wires can also be used to create wire bridges between the pins of the Wemos D1 mini and the resistors for the interactive leds of the project. We also welded a lot soldertraces on the prototype PCB's.
 
-To connect the vibration sensor to our prototype PCb we also did use Dupont cables female - female.
+To connect the vibration sensor to our prototype PCB we also did use Dupont cables female - female.
 
 Ofcourse you also will need a micro-USB cable to power the board through the Wemos D1 mini.
 
@@ -68,8 +68,23 @@ Below are photo's of our prototype of the Dice Tower. Click on a picture to view
 | --- |
 | Total overview of prototype |
 
+| [![Prototype stacked and powered ](img/prototype/tnprototype_stacked_active.jpg)](img/prototype/prototype_stacked_active.jpg) |
+| --- |
+| Prototype stacked and powered |
+
+| [![Prototype stacked and not powered (1)](img/prototype/tnprototype_stacked_not_powered_01.jpg)](img/prototype/prototype_stacked_not_powered_01.jpg) | [![Prototype stacked and not powered (2)](img/prototype/tnprototype_stacked_not_powered_02.jpg)](img/prototype/prototype_stacked_not_powered_02.jpg) |
+| --- |
+| Prototype stacked and not powered (1) | Prototype stacked and not powered (2) |
+
 ### Base plate 
 
 | [![Prototype base plate top](img/prototype/tnprototype_base_top.jpg)](img/prototype/prototype_base_top.jpg) | [![Prototype base plate bottom](img/prototype/tnprototype_base_bottom.jpg)](img/prototype/prototype_base_bottom.jpg) |
-| --- | --- |
+| --- |
 | Prototype base plate top | Prototype base plate bottom |
+
+### Logic module
+
+| [![Prototype logic module top](img/prototype/tnprototype_module_top.jpg)](img/prototype/prototype_module_top.jpg) | [![Prototype logic module bottom](img/prototype/tnprototype_module_bottom.jpg)](img/prototype/prototype_module_bottom.jpg) |
+| --- |
+| Prototype logic module top | Prototype logic module bottom |
+
