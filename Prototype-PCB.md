@@ -71,5 +71,5 @@ Below are photo's of our prototype of the Dice Tower. Click on a picture to view
 ### Base plate 
 
 | [![Prototype base plate top](img/prototype/tnprototype_base_top.jpg)](img/prototype/prototype_base_top.jpg) | [![Prototype base plate bottom](img/prototype/tnprototype_base_bottom.jpg)](img/prototype/prototype_base_bottom.jpg) |
-| --- |
+| --- | --- |
 | Prototype base plate top | Prototype base plate bottom |
