@@ -1,5 +1,3 @@
-Prototype PCB
-
 One of the methods to build the electrical part of your Dice Tower is by building a prototype PCB. You will need at least a 5 x 7 cm prototype board.
 
 Tto create some flexibility in changing things later on it is advisable to also use a 4 x6 prototype PCB to create a detachable module. In that way you can use the 5 x 7 cm prototype board as a base plate where all wires to the leds and trigger gets connected to and the 4 x 6 cm prototype board as an upgradeable logic module.
@@ -25,17 +23,19 @@ As long that you do not exceed the following limits you can use any led:
 As far as we found the data for it we do use the leds and resistors in the table below. We also specify to which power line it will be connected.
 You might need to recalculate resistor values if you use other leds with other characteristics.
 
-| Amount | Color          | Working voltage | Working current | Function                          | Power | Resistor |
-| -----: | :------------- | :-------------- | :-------------- | :-------------------------------- | :---- | :------- |
-| 2      | red (5 mm)         | 1.9 - 2.1 V     | 20 mA           | Eyes                              | 3.3V  | 100 Ω    |
-| 3      | yellow (5 mm)         | 1.9 - 2.1 V     | 20 mA           | Campfire                          | 3.3V  | 100 Ω    |
-| 1      | green (SMD 0603)|         | 3.0 - 3.2 V     | 20 mA           | Configuration / status led        | 3.3V  | 22 Ω (SMD 1206)    |
-| 20     | cold white (5 mm)     | 3.0 - 3.2 V     | 20 mA           | Lights in the tower               | 5V    | 100 Ω    |
-| 4      | warm white (1) | 3.1 V (1)       | 20 mA (1)       | Lanterns around collection bin    | 5V    | 100 Ω    |
-| 1      | red (SMD 0603) | 1.8 - 2.0V | 20 mA | Continous power led | 3.3V | 100 Ω
-| 1      | -              | -               | -               | Resistor for configuration button | 3.3V  | 4.7 kΩ   |
+| Amount | Color             | Working voltage | Working current | Function                          | Power | Resistor         |
+| -----: | :---------------- | :-------------- | :-------------- | :-------------------------------- | :---- | :--------------- |
+| 2      | red (5 mm)        | 1.9 - 2.1 V     | 20 mA           | Eyes                              | 3.3V  | 100 Ω            |
+| 3      | yellow (5 mm)     | 1.9 - 2.1 V     | 20 mA           | Campfire                          | 3.3V  | 100 Ω            |
+| 1      | green (SMD 0603)  | 3.0 - 3.2 V     | 20 mA           | Configuration / status led        | 3.3V  | 22 Ω (SMD 1206)  |
+| 20     | cold white (5 mm) | 3.0 - 3.2 V     | 20 mA           | Lights in the tower               | 5V    | 100 Ω            |
+| 4      | warm white (1)    | 3.1 V (1)       | 20 mA (1)       | Lanterns around collection bin    | 5V    | 100 Ω            |
+| 1      | red (SMD 0603)    | 1.8 - 2.0V      | 20 mA           | Continous power led               | 3.3V  | 100 Ω (SMD 1206) |
+| 1      | -                 | -               | -               | Resistor for configuration button | 3.3V  | 4.7 kΩ           |
 
 (1): The seller of the miniature lanterns did not specify the exact color, working voltage and working current. The seller only specified that it should operate on 3 to 5 volts. I assume it will be a warm white led with a working voltage of 3.1 and a working current of 20 mA.
+
+On our [self designed PCB](PCB) we use other leds and resistors for the continous power led and the configuration led. Please see our [PCB page](PCB).
 
 ### Header pins
 We dis use female heade pins on the base plate and placed in a U form. We did use the same form for the male header pins on the detachable module ends.                                                                                |
@@ -56,6 +56,8 @@ You could decide to propogate the leds connections with pin headers so you can e
 ### Wires
 To connect the leds from somewhere in the tower to your board you'll also needs wires. Wrapping wire will do. It is advisable to use black and red wires to easily distinguish the negative and positive sides coming from the leds.
 
-This wires can also be used to create wire bridges between the pins of the Wemos D1 mini and the resistors for the interactive leds of the project.
+This wires can also be used to create wire bridges between the pins of the Wemos D1 mini and the resistors for the interactive leds of the project. We also welded a lot soldertraces on the prototype PCB's.
+
+To connect the vibration sensor to our prototype PCb we also did use Dupont cables female - female.
 
 Ofcourse you also will need a micro-USB cable to power the board through the Wemos D1 mini.
