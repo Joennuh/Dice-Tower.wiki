@@ -27,7 +27,7 @@ And not on the picture:
 
 | Number | Amount | Material                          | Purpose                                                     |
 | :----: | :----: | :-------------------------------- | :---------------------------------------------------------- |
-|   13   |    1   | Shrink tube                       | To protect any open conductive material against short circuits.   |
+|   13   |    1   | Shrinking tube 2 mm               | To protect any open conductive material against short circuits.   |
 |   14   |    1   | PCB                               | And ofcourse my own designed PCB.                           |
 
 ## Tools
