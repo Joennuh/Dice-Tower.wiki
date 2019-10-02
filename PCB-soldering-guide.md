@@ -88,7 +88,7 @@ Then place the resistor with bend legs in the holes at both sides of the retangl
 
 [![Resistor placed on the PCB](img/PCB-soldering-guide/tnresistor_on_PCB_bend_legs.jpg)](img/PCB-soldering-guide/resistor_on_PCB_bend_legs.jpg)
 
-Then turn over the PCB and while holding the resistor against the PCB bend the legs of the resistor with your other hand to let the bend legs hold the resistor in its place.
+Then turn over the PCB and while holding the resistor against the PCB bend the legs of the resistor with your other hand. This step let bent legs hold the resistor in its place.
 
 
 ## Work in progress...
