@@ -52,6 +52,8 @@ To cut all overflow legs you'll need a side cutter. I prefer the yellow one on t
 
 ### Helping / third hand
 
+[![Helping hand](img/PCB-soldering-guide/tnhelping_hand.jpg)](img/PCB-soldering-guide/helping_hand.jpg)
+
 Sometimes you need to solder things with one hand, hold the pCB with the other hand and you actually need another hand to hold a material in place. An helping / third hand can be the solution for this issue. It is very advisable to have one.
 
 ## Work in progress...
