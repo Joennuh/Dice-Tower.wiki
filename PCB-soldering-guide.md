@@ -2,13 +2,13 @@ When you have decided to create a Dice Tower and use my designed PCB for it I ha
 
 Have some suggestions, improvements or other remarks? Please file an issue for it and if approved I can change this document.
 
-## Materials
+## Components
 
-These are most of the materials you will need:
+These are most of the components you will need:
 
-[![Most of the needed materials](img/PCB-soldering-guide/tna_lot_of_parts_numbered.jpg)](img/PCB-soldering-guide/a_lot_of_parts_numbered.jpg)
+[![Most of the needed components](img/PCB-soldering-guide/tna_lot_of_parts_numbered.jpg)](img/PCB-soldering-guide/a_lot_of_parts_numbered.jpg)
 
-| Number | Amount | Material                          | Purpose                                                     |
+| Number | Amount | Component                         | Purpose                                                     |
 | :----: | :----: | :-------------------------------- | :---------------------------------------------------------- |
 |    1   |   31   | 100 Ω resistor                    | Drive all cold white leds in the tower and 4 lanterns.      |
 |    2   |    1   | 4.7 kΩ resistor                   | To create an external pull-up for the configuration button. |
@@ -25,7 +25,7 @@ These are most of the materials you will need:
 
 And not on the picture:
 
-| Number | Amount | Material                          | Purpose                                                     |
+| Number | Amount | Component                         | Purpose                                                     |
 | :----: | :----: | :-------------------------------- | :---------------------------------------------------------- |
 |   13   |    1   | Shrinking tube 2 mm               | To protect any open conductive material against short circuits.   |
 |   14   |    1   | PCB                               | And ofcourse my own designed PCB.                           |
@@ -42,19 +42,54 @@ To strip the end of the wires it's best to use a stripping plier. As an alternat
 
 [![Soldering iron](img/PCB-soldering-guide/tnsoldering_iron.jpg)](img/PCB-soldering-guide/soldering_iron.jpg)
 
-To solder all materials onto the PCB you'll need ofcourse a soldering iron! I personally use an USB soldering iron. The wire is not too stiff and you can easily plug it in any USB charger which at least delivers 1,5A. But generally a normal soldering iron with a bit more heat or even heat control would be better to melt the solder a bit more easily.
+To solder all components onto the PCB you'll need ofcourse a soldering iron! I personally use an USB soldering iron. The wire is not too stiff and you can easily plug it in any USB charger which at least delivers 1,5A. But generally a normal soldering iron with a bit more heat or even heat control would be better to melt the solder a bit more easily.
 
 ### Side cutter
 
 [![Soldering iron](img/PCB-soldering-guide/tnside_cutters.jpg)](img/PCB-soldering-guide/side_cutters.jpg)
 
-To cut all overflow legs you'll need a side cutter. I prefer the yellow one on the image above. That one is more flat and stronger to cut through the legs easily and as flat as you almost can't see a leg anymore at the other side of the PCB than you soldered the material on. I don't know whether that side cutter has any special name because I couldn't find it anymore in my order history.
+To cut all overflow legs you'll need a side cutter. I prefer the yellow one on the image above. That one is more flat and stronger to cut through the legs easily and as flat as you almost can't see a leg anymore at the other side of the PCB than you soldered the component on. I don't know whether that side cutter has any special name because I couldn't find it anymore in my order history.
 
 ### Helping / third hand
 
 [![Helping hand](img/PCB-soldering-guide/tnhelping_hand.jpg)](img/PCB-soldering-guide/helping_hand.jpg)
 
-Sometimes you need to solder things with one hand, hold the pCB with the other hand and you actually need another hand to hold a material in place. An helping / third hand can be the solution for this issue. It is very advisable to have one.
+Sometimes you need to solder things with one hand, hold the PCB with the other hand and you actually need another hand to hold a component in place. An helping / third hand can be the solution for this issue. It is very advisable to have one.
+
+## Soldering
+
+This is a general soldering guide. The photos are taken with a PCB of another project of mine but the instructions are very general.
+
+### Preparation
+
+First off all you'll need to let your soldering iron heat up. Most soldering irons will do this pretty fast but some may need some time.
+
+### Start with the little things
+
+It is best to start with low components and then continue with components that are a bit higher than that. And so on. I would say: start with the resistors since they are pretty flat and there are many of them. Then you can continue with female pin headers, then the onboard leds, followed by the button, female pin headers and finally the wires.
+
+### Resistors
+
+On the PCB you find 32 places to put resistors on. They are labeled `R1` to `R32`. From `R1` to `R31` is meant for the 31 100 Ω resistors. Don't forget `R24` in the upper left corner and `R30` and `R31` in the upper right corner!`R32` is meant for the 4.7 kΩ resistor near the button.
+
+| ![100 Ω resistor](img/PCB-soldering-guide/resistor_100_ohm.jpg) | ![4.7 kΩ resistor](img/PCB-soldering-guide/resistor_4.7_kilo-ohm.jpg) |
+| --------------------------------------------------------------- | --------------------------------------------------------------------- |
+| 100 Ω resistor                                                  | 4.7 kΩ resistor                                                       |
+
+Resistors do have colored bands on them. This does tell you the value of the resistor. To calculate resistor values there are plenty of websites and apps to help you out. An website you can visit to get some explanation about the color bands on resistors is <http://www.resistorguide.com/resistor-color-code/>. My favorite Android app to help me calculate resistor values is [ElectroDroid](https://play.google.com/store/apps/details?id=it.android.demi.elettronica). You can also measure the resistor value with the Ohm measurement function of a multimeter ofcourse.
+
+[![Resistor with bend legs](img/PCB-soldering-guide/tnresistor_bend_legs.jpg)](img/PCB-soldering-guide/resistor_bend_legs.jpg)
+
+To put the resistor on the PCB bend the legs of the resistor in angle of about 90 degrees close to the body of the resistor.
+
+[![Resistor placed on the PCB](img/PCB-soldering-guide/tnresistor_placed_on_PCB.jpg)](img/PCB-soldering-guide/resistor_placed_on_PCB.jpg)
+
+Then place the resistor with bend legs in the holes at both sides of the retangle with `R...` in it where the `...` stands for a number.
+
+[![Resistor placed on the PCB](img/PCB-soldering-guide/tnresistor_on_PCB_bend_legs.jpg)](img/PCB-soldering-guide/resistor_on_PCB_bend_legs.jpg)
+
+Then turn over the PCB and while holding the resistor against the PCB bend the legs of the resistor with your other hand to let the bend legs hold the resistor in its place.
+
 
 ## Work in progress...
 
