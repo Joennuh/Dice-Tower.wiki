@@ -88,8 +88,21 @@ Then place the resistor with bend legs in the holes at both sides of the retangl
 
 [![Resistor placed on the PCB](img/PCB-soldering-guide/tnresistor_on_PCB_bend_legs.jpg)](img/PCB-soldering-guide/resistor_on_PCB_bend_legs.jpg)
 
-Then turn over the PCB and while holding the resistor against the PCB bend the legs of the resistor with your other hand. This step let bent legs hold the resistor in its place.
+Then turn over the PCB and while holding the resistor against the PCB bend the legs of the resistor with your other hand. The bent legs hold the resistor in place.
 
+[![Warm up solder pad](img/PCB-soldering-guide/tnwarm_up_solder_pad.jpg)](img/PCB-soldering-guide/warm_up_solder_pad.jpg)
+
+Now put the tip of your solder iron against the solder pad (the shiny round thing where the leg of the resistors puts through) and heat up the solder pad a few seconds. This will improve the adhesion of the solder tin a little bit.
+
+[![WApply solder tin to the solder pad](img/PCB-soldering-guide/tnapply_solder_to_solder_pad.jpg)](img/PCB-soldering-guide/apply_solder_to_solder_pad.jpg)
+
+While still holding the tip of your solder iron against the solder pad apply some solder tin onto it. Move the solder tin a little bit around the leg of the resistor so that it forms a little closed blob on the solder pad with the leg of the resistor in the middle.
+
+| [![WApply solder tin to the solder pad](img/PCB-soldering-guide/tncut_resistor_leg_01.jpg)](img/PCB-soldering-guide/cut_resistor_leg_01.jpg) | [![WApply solder tin to the solder pad](img/PCB-soldering-guide/tncut_resistor_leg_02.jpg)](img/PCB-soldering-guide/cut_resistor_leg_02.jpg) |
+| --------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Bend the legs of the resistor back to almost straight and cut off the legs. | Now it looks nice and clean.                                          |
+
+After the solder tin has been applied to the solder pad bend the legs of the resistor back to about straight and cut off the leg as close to the PCB as possible with a side cutter. Now the PCB looks nice and clean.
 
 ## Work in progress...
 
