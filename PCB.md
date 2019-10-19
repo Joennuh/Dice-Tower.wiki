@@ -1,24 +1,31 @@
 Ofcourse you can build your own prototype on a prototype board but if you want to take the PCB a step further you can choose to use a well designed PCB especially for the Dice Tower.
 
-I created a PCB design on [EasyEDA](https://www.easyeda.com): <https://easyeda.com/Joennuh/Dice-Tower> From EasyEDA you can easily export the Gerber files directly to PCB manufacturer [JLCPCB](https://www.jlcpcb.com) without the need of downloading and uploading the Gerber files. At JLCPCB you can order 5 copies of the PCB for only $2,=. That is quite neat. EasyEDA nor JLCPCB don't sponsor me and the links to them aren't affiliate links. I'm just an enthousiast about these websites.
+I created a PCB design on [EasyEDA](https://www.easyeda.com): <https://easyeda.com/Joennuh/Dice-Tower> From EasyEDA you can easily export the Gerber files directly to PCB manufacturer [JLCPCB](https://www.jlcpcb.com) without the need of downloading and uploading the Gerber files. At JLCPCB you can already order 5 copies of 1 PCB design for only $2,=. That is quite neat. For the PCB's I designed you pay around $6,= in total (shipping costs not included). EasyEDA nor JLCPCB don't sponsor me and the links to them aren't affiliate links. I'm just an enthousiast about these websites.
 
-The name "The BIG Site" on the PCB design is a kind of pseudonym and [website](https://www.thebigsite.nl "Website in Dutch!") I use for working on websites and electronics.
+The name "The BIG Site" on the PCB designs is a kind of pseudonym and [website](https://www.thebigsite.nl "Website in Dutch!") I use for working on websites and electronics.
 
 ## Design
-### Front
-![Front side of the PCB](img/PCB/PCB_v1_rev002_front.jpg)
 
-### Back
-![Back side of the PCB](img/PCB/PCB_v1_rev002_back.jpg)
+### Main PCB
 
-## Materials to match with the PCB
-### Development board
-The PCB uses the Wemos D1 mini as development board to drive the interactive leds and buttons. Currently the project doesn't use the WiFi capability of the Wemos D1 mini but the advantage of the choice to use this board is that WiFi functions can be added later on easily.
+#### Front
+![Front side of the main PCB](img/PCB/PCB_v1_rev_005_main_front.jpg)
 
-### Leds and resistors
+#### Back
+![Back side of the main PCB](img/PCB/PCB_v1_rev_005_main_back.jpg)
+
+#### Materials to match with the PCB
+
+##### Development board
+The PCB uses the Wemos D1 mini or a MH-ET LIVE ESP32 MiniKit as development board to drive the interactive leds and buttons. The Wemos D1 Mini provides basic functionality: reacting to dices put in the tower and flickering the campfire lights. The MH-ET LIVE ESP32 MiniKit provides additional functionality: a display module with pictures, configure led settings  and virtual dices.
+
+Currently the project doesn't use the WiFi capability of the Wemos D1 mini / MH-ET LIVE ESP32 MiniKit but the advantage of the choice to use this board is that WiFi functions can be added later on easily.
+
+##### Leds and resistors
 As long that you do not exceed the following limits you can use any led:
 - Maxmimum 3.3V, 12 mA for the leds driven by the Wemos D1 mini (eyes, campfire and configuration/status led).
-- Maxmimum 3.3V for the power led (not driven by GPIO but still the 3.3V power of the Wemos D1 mini).
+- Maxmimum 3.3V, 40 mA for the leds driven by the MH-ET LIVE ESP32 MiniKit (eyes, campfire leds, configuration led, status led, display indicator led, SMD leds)
+- Maxmimum 3.3V for the power led (not driven by GPIO but still uses the 3.3V power of the Wemos D1 mini / MH-ET LIVE MiniKit ESP32).
 - Maxmimum 5V for any other led.
 
 As far as we found the data for it we do use the leds and resistors in the table below. We also specify to which power line it will be connected.
@@ -36,6 +43,13 @@ On our prototype PCB we did use SMD leds with other characteristics and thus als
 
 (1): The seller of the miniature lanterns did not specify the exact color, working voltage and working current. The seller only specified that it should operate on 3 to 5 volts. I assume it will be a warm white led with a working voltage of 3.1 and a working current of 20 mA.
 
+Additionally you can place the following SMD leds and resistors. They are not necessary to be able to use the Dice Tower project and currently the software doesn't do much with this lights. They are mainly to practive SMD soldering skills. My suggestion is based on availability at of SMD components at my house at the time of writing this document.
+
+| Amount | Color          | Working voltage | Working current | Function                          | Power | Resistor |
+| -----: | :------------- | :-------------- | :-------------- | :-------------------------------- | :---- | :------- |
+| 1      | blue           | 3.0 V           | 20 mA           | SL1                               | 3.3V  | 22 Ω     |
+| 1      | red            | 2.0 V           | 20 mA           | SL2                               | 3.3V  | 100 Ω    |
+
 The placement of the leds and resistors is as follows:
 
 | PCB Object name | Material        | Remarks                                                                                                         |
@@ -46,18 +60,34 @@ The placement of the leds and resistors is as follows:
 | FIRE1 - FIRE3   | Yellow leds     | Connect with long (wrapping) wires to the yellow leds at the campfire.                                          |
 | PWR             | Red led         | On the right side of the PCB. Advisable to bend the leads to let the led shine to the right instead of the top. |
 | CFG             | Green led       | On the right side of the PCB. Advisable to bend the leads to let the led shine to the right instead of the top. |
-| R1 - R31        | 100 Ω resistors | Don't forget the diagonal R24 in the upper left corner and R30 and R31 in the top right corner!                 |
-| R32             | 4.7 kΩ resistor | Near the configuration button.                                                                                  |
+| R1 - R31        | 100 Ω resistors | Mainly situated on the bottom of the PCB. R23 & R24 are diagonal at the left side. R25 - R29 are at the top left of the PCB. R30 & R31 are at the right of the PCB below the development board. |
+| R32             | 4.7 kΩ resistor | Near the configuration button at the top right of the PCB.                                                      |
 
-### Configuration button
+And when you decide to solder the SMD components according to my suggestion:
+
+| PCB Object name | Material       | SMD size |
+| :-------------- | :------------- | :------- |
+| SL1             | blue led       | 0805     |
+| SL2             | red led        | 0805     |
+| SR1             | 22 Ω resistor  | 1206     |
+| SR2             | 100 Ω resistor | 1206     |
+
+##### Configuration & reset buttons
 Any button could do (just connect it a wire to the PCB) but for the PCB I have chosen for a sidewards 6 x 6 mm tactile button. Any depth of the button could do but I use the default one of 5 mm.
 
-### Trigger
-The trigger provides a signal to the D3 pin of the Wemos D1 mini when a dice rolling through the tube of the Dice Tower has been detected. The trigger can be a anything that shorts the D3 pin of the Wemos D1 mini to ground. This could be for example 2 pieces of aluminium hitting each other when a dice rolls on it.
+##### Trigger
+The trigger provides a signal to the D3 pin of the Wemos D1 mini or GPIO 17 pin of the MH-ET LIVE ESP32 MiniKit when a dice rolling through the tube of the Dice Tower has been detected. The trigger can be a anything that shorts the `D3` pin of the Wemos D1 mini or `IO17` pin of the MH-ET LIVE ESP32 MiniKit to ground. This could be for example 2 pieces of aluminium hitting each other when a dice rolls on it.
 
-We have chosen for the SW-18010P vibration sensor of which `DO` connects to `+ / Data in` on the PCB, `GND` to one of the `GND` pins on the top right area of the PCB and `VCC` to the `3V3` `+` pin in the `Power` section of the PCB.
+We have chosen for the SW-18010P vibration sensor of which `DO` / `IO17` connects to `TRIGGER / DATA IN` on the PCB, `GND` to one of the `-` pins on the `Power output` area of the left side of the PCB and `VCC` to the `3V3` `+` pin in the `Power output` area on the left side of the PCB.
 
-When you use a button or any other electrical object that can short a circuit you can just use the 2 pins in the `Trigger` area of the PCB`. Polarity doesn't matter in that case.
+When you use a button or any other electrical object that can short a circuit you can just use the 2 pins at `TRIGGER / DATA IN` at the left side of the PCB`. Polarity doesn't matter in that case.
 
-### Pin headers
+
+##### Pin headers
 You could decide to propogate the leds connections with pin headers so you can easily attach and detach led wires to it. Welding wires directly to the leds connections is something I would recommend to save some space in your enclosure.
+
+##### Header pins
+On the left side of the main PCB you can solder the wires of the leds directly to the PCB and thus you only need a double row 2 x 3 male header to populate the connections for the trigger pin and power. I think single row male pin headers are more easily to break and so you can decide to use 2 single rows 1 x 3 male headers. Ofcourse you can decide to solder dupont connectors to the led wires and attached that to male pin headers of the main PCB. In that case you'll need 1 double row 2 x 32 male header or 2 single row 1x 32 male headers.
+
+For the Wemos D1 Mini / MH-ET LIVE ESP32 MiniKit it is advisable to use 2 double rows 2 x 10 female headers or 4 single row 1 x 10 female headers. On the Wemos D1 mini you can solder the default male pin headers delivered with your Wemos D1 mini (2 single rows 1 x 8 male header). On the MH-ET LIVE ESP32 MiniKit I would advice to solder 2 double rows 2 x 10 male headers.
+
