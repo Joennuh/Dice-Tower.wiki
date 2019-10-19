@@ -4,24 +4,22 @@ I created a PCB design on [EasyEDA](https://www.easyeda.com): <https://easyeda.c
 
 The name "The BIG Site" on the PCB designs is a kind of pseudonym and [website](https://www.thebigsite.nl "Website in Dutch!") I use for working on websites and electronics.
 
-## Design
+## Design - Main PCB
 
-### Main PCB
-
-#### Front
+### Front
 ![Front side of the main PCB](img/PCB/PCB_v1_rev_005_main_front.jpg)
 
-#### Back
+### Back
 ![Back side of the main PCB](img/PCB/PCB_v1_rev_005_main_back.jpg)
 
-#### Materials to match with the PCB
+### Materials to match with the PCB
 
-##### Development board
+#### Development board
 The PCB uses the Wemos D1 mini or a MH-ET LIVE ESP32 MiniKit as development board to drive the interactive leds and buttons. The Wemos D1 Mini provides basic functionality: reacting to dices put in the tower and flickering the campfire lights. The MH-ET LIVE ESP32 MiniKit provides additional functionality: a display module with pictures, configure led settings  and virtual dices.
 
 Currently the project doesn't use the WiFi capability of the Wemos D1 mini / MH-ET LIVE ESP32 MiniKit but the advantage of the choice to use this board is that WiFi functions can be added later on easily.
 
-##### Leds and resistors
+#### Leds and resistors
 As long that you do not exceed the following limits you can use any led:
 - Maxmimum 3.3V, 12 mA for the leds driven by the Wemos D1 mini (eyes, campfire and configuration/status led).
 - Maxmimum 3.3V, 40 mA for the leds driven by the MH-ET LIVE ESP32 MiniKit (eyes, campfire leds, configuration led, status led, display indicator led, SMD leds)
@@ -72,10 +70,10 @@ And when you decide to solder the SMD components according to my suggestion:
 | SR1             | 22 Ω resistor  | 1206     |
 | SR2             | 100 Ω resistor | 1206     |
 
-##### Configuration & reset buttons
+#### Configuration & reset buttons
 Any button could do (just connect it a wire to the PCB) but for the PCB I have chosen for a sidewards 6 x 6 mm tactile button. Any depth of the button could do but I use the default one of 5 mm.
 
-##### Trigger
+#### Trigger
 The trigger provides a signal to the D3 pin of the Wemos D1 mini or GPIO 17 pin of the MH-ET LIVE ESP32 MiniKit when a dice rolling through the tube of the Dice Tower has been detected. The trigger can be a anything that shorts the `D3` pin of the Wemos D1 mini or `IO17` pin of the MH-ET LIVE ESP32 MiniKit to ground. This could be for example 2 pieces of aluminium hitting each other when a dice rolls on it.
 
 We have chosen for the SW-18010P vibration sensor of which `DO` / `IO17` connects to `TRIGGER / DATA IN` on the PCB, `GND` to one of the `-` pins on the `Power output` area of the left side of the PCB and `VCC` to the `3V3` `+` pin in the `Power output` area on the left side of the PCB.
@@ -83,10 +81,10 @@ We have chosen for the SW-18010P vibration sensor of which `DO` / `IO17` connect
 When you use a button or any other electrical object that can short a circuit you can just use the 2 pins at `TRIGGER / DATA IN` at the left side of the PCB`. Polarity doesn't matter in that case.
 
 
-##### Pin headers
+#### Pin headers
 You could decide to propogate the leds connections with pin headers so you can easily attach and detach led wires to it. Welding wires directly to the leds connections is something I would recommend to save some space in your enclosure.
 
-##### Header pins
+#### Header pins
 On the left side of the main PCB you can solder the wires of the leds directly to the PCB and thus you only need a double row 2 x 3 male header to populate the connections for the trigger pin and power. I think single row male pin headers are more easily to break and so you can decide to use 2 single rows 1 x 3 male headers. Ofcourse you can decide to solder dupont connectors to the led wires and attached that to male pin headers of the main PCB. In that case you'll need 1 double row 2 x 32 male header or 2 single row 1x 32 male headers.
 
 For the Wemos D1 Mini / MH-ET LIVE ESP32 MiniKit it is advisable to use 2 double rows 2 x 10 female headers or 4 single row 1 x 10 female headers. On the Wemos D1 mini you can solder the default male pin headers delivered with your Wemos D1 mini (2 single rows 1 x 8 male header). On the MH-ET LIVE ESP32 MiniKit I would advice to solder 2 double rows 2 x 10 male headers.
