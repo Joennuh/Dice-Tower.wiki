@@ -88,7 +88,7 @@ For the Wemos D1 Mini / MH-ET LIVE ESP32 MiniKit it is advisable to use 2 double
 #### Display module port
 This is a serial connector, type DB9. If you use a Wemos D1 mini or when you do not plan to use the display module you can leave tthis unpopulated. Elsewhise this port is meant to connect the display module to through a serial cable.
 
-**WARNING!** NEVER CONENCT THE DISPLAY MODULE PORT TO A PC OR OTHER SERIAL DEVICE. RISK FOR SHORT CIRCUIT AND DAMAGE!
+**WARNING!** NEVER CONNECT THE DISPLAY MODULE PORT TO A PC OR OTHER SERIAL DEVICE. RISK FOR SHORT CIRCUIT AND DAMAGE!
 
 ## Display module PCB
 
@@ -122,7 +122,7 @@ The placement of the leds and resistors is as follows:
 | PCB Object name | Material        | Remarks                                                                                                         |
 | :-------------- | :-------------- | :-------------------------------------------------------------------------------------------------------------- |
 | IND_LED         | Blue led        | Display indicator led. Proposal is to use a blue led. Doesn't need to be populated.                             |
-| PWR_LED         | Red led         | Power led conencted to the 5V power distribution. Proposal is to use a red led. Doesn't need to be populated.   |
+| PWR_LED         | Red led         | Power led connected to the 5V power distribution. Proposal is to use a red led. Doesn't need to be populated.   |
 | R1 &  R2        | 4.7 kΩ resistor | Near the up and down buttons `BTN_UP` and `BTN_DWN`.                                                            |
 | R3              | 22 Ω resistor   | Resistor for display indicator led. Leave empty if there is no led connected to `IND_LED +` and `IND_LED -` on the bottom of the PCB. |
 | R4              | 150 Ω resistor  | Resistor for power led. Leave empty if there is no led connected to `PWR_LED`.                                  |
@@ -147,9 +147,9 @@ As a last option I can think of you can add a JST XH connector to the display mo
 Havind a wires solution is the best way if you use an enclosure. Not every enclosure is the same. With a wire you have a great flexibility to move around with the display.
 
 #### Header pins
-On the bottom side you can solder wires to seperate buttons and a seperate display indicator led to the bottom of the display module PCB. Ofcourse you can decide to make dupont cables to the buttons and led. In that case I advise you make female dupont conenctors to the buttons and led so that you can use a 1 x 8 pins male header on the display module PCB. I would advise to use angled male pin header so that in most cases little height won't be an issue.
+On the bottom side you can solder wires to seperate buttons and a seperate display indicator led to the bottom of the display module PCB. Ofcourse you can decide to make dupont cables to the buttons and led. In that case I advise you make female dupont connectors to the buttons and led so that you can use a 1 x 8 pins male header on the display module PCB. I would advise to use angled male pin header so that in most cases little height won't be an issue.
 
 #### Display module port
 This is a serial connector, type DB9. It is meant to connect the display module to through a serial cable.
 
-**WARNING!** NEVER CONENCT THE DISPLAY MODULE PORT TO A PC OR OTHER SERIAL DEVICE. RISK FOR SHORT CIRCUIT AND DAMAGE!
+**WARNING!** NEVER CONNECT THE DISPLAY MODULE PORT TO A PC OR OTHER SERIAL DEVICE. RISK FOR SHORT CIRCUIT AND DAMAGE!
