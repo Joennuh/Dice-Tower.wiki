@@ -4,7 +4,7 @@ I created a PCB design on [EasyEDA](https://www.easyeda.com): <https://easyeda.c
 
 The name "The BIG Site" on the PCB designs is a kind of pseudonym and [website](https://www.thebigsite.nl "Website in Dutch!") I use for working on websites and electronics.
 
-## Design - Main PCB
+## Main PCB
 
 ### Front
 ![Front side of the main PCB](img/PCB/PCB_v1_rev_005_main_front.jpg)
@@ -80,12 +80,76 @@ We have chosen for the SW-18010P vibration sensor of which `DO` / `IO17` connect
 
 When you use a button or any other electrical object that can short a circuit you can just use the 2 pins at `TRIGGER / DATA IN` at the left side of the PCB`. Polarity doesn't matter in that case.
 
-
-#### Pin headers
-You could decide to propogate the leds connections with pin headers so you can easily attach and detach led wires to it. Welding wires directly to the leds connections is something I would recommend to save some space in your enclosure.
-
 #### Header pins
 On the left side of the main PCB you can solder the wires of the leds directly to the PCB and thus you only need a double row 2 x 3 male header to populate the connections for the trigger pin and power. I think single row male pin headers are more easily to break and so you can decide to use 2 single rows 1 x 3 male headers. Ofcourse you can decide to solder dupont connectors to the led wires and attached that to male pin headers of the main PCB. In that case you'll need 1 double row 2 x 32 male header or 2 single row 1x 32 male headers.
 
 For the Wemos D1 Mini / MH-ET LIVE ESP32 MiniKit it is advisable to use 2 double rows 2 x 10 female headers or 4 single row 1 x 10 female headers. On the Wemos D1 mini you can solder the default male pin headers delivered with your Wemos D1 mini (2 single rows 1 x 8 male header). On the MH-ET LIVE ESP32 MiniKit I would advice to solder 2 double rows 2 x 10 male headers.
 
+#### Display module port
+This is a serial connector, type DB9. If you use a Wemos D1 mini or when you do not plan to use the display module you can leave tthis unpopulated. Elsewhise this port is meant to connect the display module to through a serial cable.
+
+**WARNING!** NEVER CONENCT THE DISPLAY MODULE PORT TO A PC OR OTHER SERIAL DEVICE. RISK FOR SHORT CIRCUIT AND DAMAGE!
+
+## Display module PCB
+
+### Front
+![Front side of the main PCB](img/PCB/PCB_v1_rev_005_display_module_front.jpg)
+
+### Back
+![Back side of the main PCB](img/PCB/PCB_v1_rev_005_display_module_back.jpg)
+
+### Materials to match with the PCB
+
+#### Leds and resistors
+As long that you do not exceed the following limits you can use any led:
+- Maxmimum 3.3V, 12 mA for the leds driven by the Wemos D1 mini (display indicator led, `IND_LED`).
+- Maxmimum 3.3V, 40 mA for the leds driven by the MH-ET LIVE ESP32 MiniKit (display indicator led, `IND_LED`)
+- Maxmimum 5V for any other led.
+
+As far as we found the data for it we do use the leds and resistors in the table below. We also specify to which power line it will be connected.
+You might need to recalculate resistor values if you use other leds with other characteristics.
+
+| Amount | Color          | Working voltage | Working current | Function                          | Power | Resistor |
+| -----: | :------------- | :-------------- | :-------------- | :-------------------------------- | :---- | :------- |
+| 1      | blue           | 3.0 - 3.2 V     | 20 mA           | Display indicator led `IND_LED` or led connected to `IND_LED +` and `IND_LED -` on the bottom of the PCB. | 3.3V  | 22 Ω     |
+| 1      | red            | 1.9 - 2.1 V     | 20 mA           | Campfire                          | 5V    | 150 Ω    |
+| 2      | -              | -               | -               | Resistors for up and down buttons | 3.3V  | 4.7 kΩ   |
+
+Both the display indicator led `IND_LED` and power led `PWR_LED` doesn't need to be populated. Leaving both unpopulated doesn't affect the working of the display module and the rest of the Dice Tower.
+
+The placement of the leds and resistors is as follows:
+
+| PCB Object name | Material        | Remarks                                                                                                         |
+| :-------------- | :-------------- | :-------------------------------------------------------------------------------------------------------------- |
+| IND_LED         | Blue led        | Display indicator led. Proposal is to use a blue led. Doesn't need to be populated.                             |
+| PWR_LED         | Red led         | Power led conencted to the 5V power distribution. Proposal is to use a red led. Doesn't need to be populated.   |
+| R1 &  R2        | 4.7 kΩ resistor | Near the up and down buttons `BTN_UP` and `BTN_DWN`.                                                            |
+| R3              | 22 Ω resistor   | Resistor for display indicator led. Leave empty if there is no led connected to `IND_LED +` and `IND_LED -` on the bottom of the PCB. |
+| R4              | 150 Ω resistor  | Resistor for power led. Leave empty if there is no led connected to `PWR_LED`.                                  |
+
+#### Select button
+For the select button you have 2 options:
+* Connect a default tactile momentary push button to `BTN_SEL`. The sqaure size needs to be 6 x 6 mm. The height needs to be heigh enough to reach the top of your enclosure. If you don't use an enclosure you can stick to a flat one of about 5 mm.
+* Connect any kind of button to `BTN_SEL +` and `BTN_SEL -` at the pin headers at the bottom of the PCB. The polarity doesn't matter.
+
+#### Up and down buttons
+For the up and down buttons you have 2 options:
+* Connect a default sidewards tactile momentary push button 6 x 6 mm. The height of the button needs to be suitable to be able to press it on the outside of your enclosure. If you don't use an enclosure you can use a flat size button of for example 5 mm.
+* Connect any kind of button to `BTN_UP +` and `BTN_UP -` for the up button and to `BTN_DWN +` and `BTN_DWN -` for the down button. For both buttons the polarity doesn't matter.
+
+#### SSD1306 Display
+There are several ways to attach a SSD1306 OLED display to the display module. Most of the SSD1306 display module do have pre-soldered male header pins attached to them selfs. If you don't want to desolder the pin headers you can decide to solder 1x4 female pin headers to the PCB on the connectors `GND`, `VCC`, `SCK` and `SDA`.
+
+Another way to attach the screen to the display module PCB is to desolder the male header pins (or buy a SSD1036 display module without pre-soldered male header pins) and solder wrapping wires (or other kind of flexible wires) between the SSD1306 display module and the display module PCB.
+
+As a last option I can think of you can add a JST XH connector to the display module PCB. In that way you still have a connector and you still have a wire solution.
+
+Havind a wires solution is the best way if you use an enclosure. Not every enclosure is the same. With a wire you have a great flexibility to move around with the display.
+
+#### Header pins
+On the bottom side you can solder wires to seperate buttons and a seperate display indicator led to the bottom of the display module PCB. Ofcourse you can decide to make dupont cables to the buttons and led. In that case I advise you make female dupont conenctors to the buttons and led so that you can use a 1 x 8 pins male header on the display module PCB. I would advise to use angled male pin header so that in most cases little height won't be an issue.
+
+#### Display module port
+This is a serial connector, type DB9. It is meant to connect the display module to through a serial cable.
+
+**WARNING!** NEVER CONENCT THE DISPLAY MODULE PORT TO A PC OR OTHER SERIAL DEVICE. RISK FOR SHORT CIRCUIT AND DAMAGE!
