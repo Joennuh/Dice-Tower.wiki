@@ -9,7 +9,7 @@ Below are the components needed to solder the main PCB designed by me:
 |   20   | 5 mm cold white led               | To let the tower shine in a beatiful way.                   |
 |    3   | 5 mm red led                      | Eyes of the skull on the tower & continous power led.       |
 |    3   | 5 mm yellow led                   | Campfire                                                    |
-|    1   | Wemos D1 mini (basic functionality) / Wemos D1 mini (basic functionality)/ MH-ET LIVE ESP32 MiniKit (extended functionality) | The heart of the machine. Model doesn't bother much but we mainly release for the MH-ET LIVE ESP32 MiniKit and Wemos D1 mini. With the MH-ET LIVE ESP32 MiniKit you have extended functionality like the ability to attach a display module with animations, adjusting settings and (a) virtual dice(s). |
+|    1   | Wemos D1 mini (basic functionality) / Wemos D1 mini pro (basic functionality) / MH-ET LIVE ESP32 MiniKit (extended functionality) | The heart of the machine. Model doesn't bother much but we mainly release for the MH-ET LIVE ESP32 MiniKit and Wemos D1 mini. With the MH-ET LIVE ESP32 MiniKit you have extended functionality like the ability to attach a display module with animations, adjusting settings and (a) virtual dice(s). |
 |    2   | Angled tactile momentairy button 6x6x5mm | Configuration button and reset button.                        |
 |    1   | 5 mm green led                    | Configuration / status led                                  |
 |    1   | SW-18010P vibration sensor or other dice detection system | We use the SW-18010P as dice detector but anything which can set Wemos D1 mini's pin `D3`or MH-ET LIVE ESP32 MiniKit's `IO17` to `HIGH` is possible. |
