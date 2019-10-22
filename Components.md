@@ -1,3 +1,5 @@
+## Main PCB
+
 Below are the components needed to solder the main PCB designed by me:
 
 | Amount | Component                         | Purpose                                                     |
@@ -23,8 +25,34 @@ Optional:
 
 | Amount | Component                         | Purpose                                                     |
 | :----: | :-------------------------------- | :---------------------------------------------------------- |
-|    1   | DB9 serial connector              | To be able to connect the display module to the main PCB. Only applicable if you use the MH-ET LIVE ESP32 MiniKit. |
+|    1   | DB9 serial connector              | To be able to connect the main PCB with the display module. Only applicable if you use the MH-ET LIVE ESP32 MiniKit. |
 |    1   | SMD 0805 blue led                 | For the SMD led spot called `SL1`. Currently it isn't in use for anything special. |
 |    1   | SMD 0805 red led                  | For the SMD led spot called `SL2`. Currently it isn't in use for anything special. |
 |    1   | SMD 1206 22 Ω resistor            | For the SMD resistor spot called `SR1` to drive the blue SMD led. |
 |    1   | SMD 1206 100 Ω resistor           | For the SMD resistor spot called `SR2` to drive the red SMD led. |
+
+## Display module PCB
+
+The main PCB already has some room for customization but the display module has even more room for customization.
+
+For a simple to solder project I would recommend this components list.
+
+| Amount | Component                         | Purpose                                                     |
+| :----: | :-------------------------------- | :---------------------------------------------------------- |
+|    1   | 22 Ω resistor                     | For the blue display indicator led.                         |
+|    1   | 150 Ω resistor                    | For the red power led.                                      |
+|    2   | 4.7 kΩ resistor                   | External pull-up for the up and down buttons.               |
+|    1   | 5 mm blue led                     | Display indicator led                                       |
+|    1   | 5 mm red led                      | Power led                                                   |
+|    2   | Angled tactile momentary button 6x6x5mm | Up and down buttons                                        |
+|    1   | Regular tactile momentary button 6x6x5 | Select button                                              |
+|    1   | DB9 serial connector              | To be able to connect the display module to the main PCB.  |
+| 1 - 2  | Wrapping wire (any color or black and red) | One roll of wrapping wire can be enough but to distinguish negative and positive connections of the leds from each other it is advisable to use black and red wrapping wires. You can use the same wrapping wire as you use for the main PCB.|
+|    1   | Solder                            | Ofcourse. How else would you solder all parts to the PCB? You can use the same solder wire as you use for the main PCB. |
+|    1   | Shrinking tube 2 mm               | To protect any open conductive material of seperate (luminated) buttons and leds against short circuits. You can use the same shrinking tube as for the main PCB. |
+|    1   | PCB                               | And ofcourse my own designed main PCB.                           |
+
+Some suggestion to use the display module PCB in other ways:
+* Not using the display indicator led `IND_LED`. In that way you also don't need to solder a 22 Ω resistor on `R3`.
+* Using a luminated button. In that case you still have to solder a resistor on `R3`. The led it self an be connected to `IND_LED +` and `IND_LED -` on the bottom of the PCB. The best is to use the luminated button as select button. In that case you also can leave the 6x6x5 mm `BTN_SEL` unpopulated and instead solder the button part of the luminated button to `BTN_SEL +` and `BTN_SEL -` on the bottom of the PCB.
+* Not using power led `PWR_LED`. In that case also don't need to solder a resistor on `R4`.
