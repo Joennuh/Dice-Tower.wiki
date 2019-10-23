@@ -4,7 +4,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-| [Components](Component)            |                     [Tools](Tools) |
+| [PCB soldering guide](PCB-soldering-guide) |                     [Tools](Tools) |
 
 ## Main PCB
 
