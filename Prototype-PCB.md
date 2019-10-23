@@ -1,3 +1,5 @@
+![Work in Progress. This Wiki is not finished yet and thus may contain incomplete or incorrect information. Once finished this message will be removed.](img/wiki_work_in_progress.png)
+
 One of the methods to build the electrical part of your Dice Tower is by building a prototype PCB. You will need at least a 5 x 7 cm prototype board.
 
 To create some flexibility in changing things later on it is advisable to also use a 4 x6 prototype PCB to create a detachable module. In that way you can use the 5 x 7 cm prototype board as a base plate where all wires to the leds and trigger gets connected to and the 4 x 6 cm prototype board as an upgradeable logic module.

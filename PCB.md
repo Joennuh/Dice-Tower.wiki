@@ -1,3 +1,5 @@
+![Work in Progress. This Wiki is not finished yet and thus may contain incomplete or incorrect information. Once finished this message will be removed.](img/wiki_work_in_progress.png)
+
 Ofcourse you can build your own prototype on a prototype board but if you want to take the PCB a step further you can choose to use a well designed PCB especially for the Dice Tower.
 
 I created a PCB design on [EasyEDA](https://www.easyeda.com): <https://easyeda.com/Joennuh/Dice-Tower> From EasyEDA you can easily export the Gerber files directly to PCB manufacturer [JLCPCB](https://www.jlcpcb.com) without the need of downloading and uploading the Gerber files. At JLCPCB you can already order 5 copies of 1 PCB design for only $2,=. That is quite neat. For the PCB's I designed you pay around $6,= in total (shipping costs not included). EasyEDA nor JLCPCB don't sponsor me and the links to them aren't affiliate links. I'm just an enthousiast about these websites.

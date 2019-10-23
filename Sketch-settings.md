@@ -1,3 +1,5 @@
+![Work in Progress. This Wiki is not finished yet and thus may contain incomplete or incorrect information. Once finished this message will be removed.](img/wiki_work_in_progress.png)
+
 This page describes the settings that can be changed in the sketch.
 
 ## Eye leds
