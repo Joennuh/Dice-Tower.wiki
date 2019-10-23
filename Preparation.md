@@ -2,7 +2,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-|                  [Tools](Tools.md) |                                    |
+|                     [Tools](Tools) |                                    |
 
 ## Preparation
 

@@ -2,7 +2,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-|        [Components](Components.md) |      [Preparation](Preparation.md) |
+|           [Components](Components) |         [Preparation](Preparation) |
 
 ## Stripping plier
 

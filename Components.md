@@ -4,7 +4,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-| [Components](Components.md)        |                  [Tools](Tools.md) |
+| [Components](Component)            |                     [Tools](Tools) |
 
 ## Main PCB
 
