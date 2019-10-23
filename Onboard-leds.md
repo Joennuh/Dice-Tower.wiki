@@ -4,7 +4,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-|             [Resistors](Resistors) |                                    |
+|             [Resistors](Resistors) |                 [Buttons](Buttons) |
 
 ## Introduction
 
