@@ -1,5 +1,9 @@
 ![Work in Progress. This Wiki is not finished yet and thus may contain incomplete or incorrect information. Once finished this message will be removed.](img/wiki_work_in_progress.png)
 
+| Previous page                      |                          Next page |
+| :--------------------------------- | ---------------------------------: |
+|        [Components](Components.md) |      [Preparation](Preparation.md) |
+
 ## Stripping plier
 
 [![Stripping plier](img/PCB-soldering-guide/tnstripping_plier.jpg)](img/PCB-soldering-guide/stripping_plier.jpg)

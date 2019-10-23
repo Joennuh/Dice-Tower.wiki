@@ -1,3 +1,11 @@
+![Work in Progress. This Wiki is not finished yet and thus may contain incomplete or incorrect information. Once finished this message will be removed.](img/wiki_work_in_progress.png)
+
+## Navigation
+
+| Previous page                      |                          Next page |
+| :--------------------------------- | ---------------------------------: |
+|                                    |        [Components](Components.md) |
+
 When you have decided to create a Dice Tower and use my designed PCB for it I have a soldering guide for you. I made it as complete as possible. It is based on my own soldering experience and I'm not an expert. So I wont claim this is the best soldering guide available but I'm hopefull that it will be a good start for some people. It's a long document but it's very scrollable. Most images in this document are clickable to see the original sized image.
 
 Have some suggestions, improvements or other remarks? Please file an issue for it and if approved I can change this document.
