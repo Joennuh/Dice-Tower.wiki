@@ -8,6 +8,9 @@
 	- [Components](Components)
 	- [Tools](Tools)
 	- [Preparation](Preparation)
+	- [SMD](SMD)
+	- [Resistors](Resistors)
+	- [Onboard leds](Onboard-leds)
 
 ## Sketch
 - [Sketch settings](Sketch-settings)

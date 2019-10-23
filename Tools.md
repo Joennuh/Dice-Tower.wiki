@@ -1,8 +1,14 @@
 ![Work in Progress. This Wiki is not finished yet and thus may contain incomplete or incorrect information. Once finished this message will be removed.](img/wiki_work_in_progress.png)
 
+## Navigation
+
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
 |           [Components](Components) |         [Preparation](Preparation) |
+
+## Introduction
+
+To be able to solder in a comfortable way it is best to use several tools. This page describes which tools could be very helpfull to use while soldering.
 
 ## Stripping plier
 

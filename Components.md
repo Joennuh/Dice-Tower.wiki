@@ -6,6 +6,10 @@
 | :--------------------------------- | ---------------------------------: |
 | [PCB soldering guide](PCB-soldering-guide) |                     [Tools](Tools) |
 
+## Introduction
+
+This page describes which components you will need per PCB of the Dice Tower project.
+
 ## Main PCB
 
 Below are the components needed to solder the main PCB designed by me:
