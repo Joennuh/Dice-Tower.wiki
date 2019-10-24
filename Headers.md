@@ -4,7 +4,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-|                 [Buttons](Buttons) |                 [Headers](Headers) |
+|                 [Buttons](Buttons) | DB 9 serial socket](DB9-serial-socket) |
 
 ## Introduction
 
@@ -41,6 +41,32 @@ On the photo above only one leg of the 1 x 2 male header is soldered. Since this
 
 ## Female headers
 
-Female headers almost go in the same way as male headers except they have a bit more options to support them to solder it straight to the PCB.
+Female headers do a bit like male headers as it comes to soldering them. You can't push female headers in foam so you'll need other ways to support the headers and PCB while soldering.
 
--- More to come... --
+One way to support headers is to put 2 seperate header rows upside down on your table and place the PCB on top of it with the side on which the header has to be solder facing down to your table ofcourse. Again it is advisable to solder only the legs on the end of the header rows so that you can more easily adjust the header row.
+
+If there is no pair of header rows to solder together then you need to find another way to support the header and PCB. You cna place something of the same height of the header row to support a part of the PCB while soldering. Another solution is to use a helping hand / third hand of which 2 hands hold the PCB horizontal and a 3rd leg holds the header row in place below the PCB.
+
+### Soldering female headers with the help of a module with male headers
+
+My favorite way to hold header rows in correct place is to first solder the male headers to the module I want to attach later on on the PCB.  The best way to solder the male headers straight to that module is to use a breadboard for it.
+
+| [![Attach the female header to the male pin header of the module and place it on the PCB.](img/PCB-soldering-guide/tnheader_female_01.jpg)](img/PCB-soldering-guide/header_female_01.jpg) | [![Turn everything upside down.](img/PCB-soldering-guide/tnheader_female_02.jpg)](img/PCB-soldering-guide/header_female_02.jpg) |
+| --------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Attach the female header to the male pin header of the module and place it on the PCB. | Turn everything upside down.                       |
+
+After that I push the female part of the female header row on the male header pins and then place the main PCB on top of that.
+
+| [![Solder the first leg of the female header.](img/PCB-soldering-guide/tnheader_female_03.jpg)](img/PCB-soldering-guide/header_female_03.jpg) | [![Solder the last leg of the female header. You can hold the PCB in place with your middle fingers for example.](img/PCB-soldering-guide/tnheader_female_04.jpg)](img/PCB-soldering-guide/header_female_04.jpg) |
+| --------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Solder the first leg of the female header.                      | Solder the last leg of the female header. You can hold the PCB in place with your middle fingers for example. |
+
+Now it is more easily to hold the PCB in its place with one of your fingers in 1 spot while holding another part of the PCB in place in another spot. Then it is best to start solder only the legs on the begin and end of the female header. In that way you can correct the tilt of the header row as described above at the male header section.
+
+| [![Now solder the rest of the legs of the female header.](img/PCB-soldering-guide/tnheader_female_05.jpg)](img/PCB-soldering-guide/header_female_05.jpg) | [![This can be the final result for the female headers.](img/PCB-soldering-guide/tnheader_female_06.jpg)](img/PCB-soldering-guide/header_female_06.jpg) |
+| --------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Now solder the rest of the legs of the female header.           | This can be the final result for the female headers.                  |
+
+If you have placed the female headers correctly you can solder the rest of the pins of the female header. If all went well the final result for the female headers could looks omething like the result on the photo above on the right.
+
+
