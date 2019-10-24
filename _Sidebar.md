@@ -12,7 +12,7 @@
 	- [Resistors](Resistors)
 	- [Onboard leds](Onboard-leds)
 	- [Buttons](Buttons)
-	- Pin headers
+	- [Headers](Headers)
 	- DB9 serial socket
 	- External leds
 
