@@ -4,7 +4,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-|       [Onboard leds](Onboard-leds) |                                    |
+|       [Onboard leds](Onboard-leds) |                 [Headers](Headers) |
 
 ## Introduction
 
