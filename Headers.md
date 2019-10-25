@@ -4,7 +4,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-|                 [Buttons](Buttons) | [DB 9 serial socket](DB9-serial-socket) |
+|                 [Buttons](Buttons) | [DB9 serial socket](DB9-serial-socket) |
 
 ## Introduction
 

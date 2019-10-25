@@ -13,7 +13,7 @@
 	- [Onboard leds](Onboard-leds)
 	- [Buttons](Buttons)
 	- [Headers](Headers)
-	- DB9 serial socket
+	- [DB9 serial socket][DB9-serial-socket)
 	- External leds
 
 ## Sketch
