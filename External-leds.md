@@ -60,11 +60,11 @@ This can be the end result of soldering the wire to the lead of the external led
 
 Put the ground / negative wire on the left column of the 2 columns of holes for the leds.
 
-[![Correct spot on the PCB.](img/PCB-soldering-guide/tnExternal_leds_PCB_01.jpg)](img/PCB-soldering-guide/External_leds_PCB_01.jpg)
+![Correct spot on the PCB.](img/PCB-soldering-guide/External_leds_PCB_01.jpg)]
 
 While writing this soldering guide I don't have the PCB of the Dice Tower yet and thus the photo above isn't correct (it is a photo from another project). The correct spot for the ground / negative wire of the external led is the left column on the `Continous lit leds` section of the PCB. This column is marked with a `-` and is the column for the ground / negative wires of all leds, trigger and power output. Later on the wire of the positive lead of the external led should be soldered to the right of the hole you soldered the previous wire on. This hole is in the column for the positive side of connected components and is marked with a `+`.
 
-[![Onboard leds can be made external](img/PCB-soldering-guide/tnExternal_leds_PCB_02.jpg)](img/PCB-soldering-guide/External_leds_PCB_02.jpg)
+![Onboard leds can be made external](img/PCB-soldering-guide/External_leds_PCB_02.jpg)]
 
 When you are not satisfied with having onboard leds you can solder wires of external leds to the spots for onboard leds. The hole on the flat side of the mark is for the ground / negative side of the external led and the other hole is for the positive side of the external led. On out PCB's there are extra marks with `-` (ground / negative) and `+` (positive).
 
