@@ -15,7 +15,7 @@
 	- [Headers](Headers)
 	- [DB9 serial socket](DB9-serial-socket)
 	- [External leds](External-leds)
-	- Screws
+	- [Bolts and screws](Bolts-and-screws)
 
 ## Sketch
 - [Sketch settings](Sketch-settings)

@@ -4,7 +4,7 @@
 
 | Previous page                      |                          Next page |
 | :--------------------------------- | ---------------------------------: |
-| [DB9 serial socket](DB9-serial-socket) |                  [Screws](Screws) |
+| [DB9 serial socket](DB9-serial-socket) | [Bolts-and-screws](Bolts-and-screws) |
 
 ## Introduction
 
