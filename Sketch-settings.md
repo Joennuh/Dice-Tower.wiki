@@ -328,7 +328,7 @@ The value should be provided in milliseconds.
 
 ## ESP32 / MH-ET LIVE ESP32 MiniKit only settings
 ```c++
-int screenContrast = 255; // OLED screen contrast
+int screenContrast = 255;
 ```
 Initial contrast / brightness of the SSD1306 display on the display module. Range of 0 to 255.
 
@@ -362,20 +362,20 @@ Sets the initial mode of the indicator led on the display module. The 3 possible
 | Value | Mode description          |
 | :---: | :------------------------ |
 |   0   | Reply to button presses.  |
-|   1   | Contionous on             |
+|   1   | Continous on              |
 |   2   | Continous off             |
 
 ----------------------------------------
 
 ```c++
-int diLedIdleIntensity = 255; // Idle intensity of display indicator led
+int diLedIdleIntensity = 255;
 ```
 Sets the intensity of the indicator led on the display module when no button is pressed. The range is 0 to 255. `0`is off and `255` is the brightest.
 
 ----------------------------------------
 
 ```c++
-int diLedActiveIntensity = 10; // Active intensity of display indicator led
+int diLedActiveIntensity = 10;
 ```
 Sets the intensity of the indicator led on the display module when a button is pressed. The range is 0 to 255. `0`is off and `255` is the brightest. The default of `10` will dim the led while a button press is detected.
 
@@ -396,14 +396,14 @@ This sets how long the indicator led on the display module should stay off / dim
 ----------------------------------------
 
 ```c++
-int diLedDoubleClickDurationOff = 200; // How long in milliseconds should the display indicator led stay off in the on state of blinking after a double click on one of the buttons on the display module.
+int diLedDoubleClickDurationOff = 200;
 ```
 This sets how long the indicator led on the display module should stay off / dim during the off state of blinking after a double click on on of the buttons of the display module has been performed. The value should be provided in milliseconds.
 
 ----------------------------------------
 
 ```c++
-int diLedDoubleClickDurationOn = 200; // How long in milliseconds should the display indicator led stay on in the on state of blinking after a double click on one of the buttons on the display module.
+int diLedDoubleClickDurationOn = 200;
 ```
 This sets how long the indicator led on the display module should stay on during the on state of blinking after a double click on on of the buttons of the display module has been performed. The value should be provided in milliseconds.
 
