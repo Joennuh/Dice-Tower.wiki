@@ -3,7 +3,6 @@
 
 ## PCB
 - [PCB](PCB)
-- [Prototype PCB](Prototype-PCB)
 - [PCB soldering guide](PCB-soldering-guide)
 	- [Components](Components)
 	- [Tools](Tools)
@@ -16,6 +15,7 @@
 	- [DB9 serial socket](DB9-serial-socket)
 	- [External leds](External-leds)
 	- [Bolts and screws](Bolts-and-screws)
+- [Prototype PCB](Prototype-PCB)
 
 ## Sketch
 - [Sketch settings](Sketch-settings)
