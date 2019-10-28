@@ -18,4 +18,5 @@
 - [Prototype PCB](Prototype-PCB)
 
 ## Sketch
+- [ESP32](ESP32)
 - [Sketch settings](Sketch-settings)
