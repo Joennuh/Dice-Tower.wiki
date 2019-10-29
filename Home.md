@@ -24,13 +24,9 @@ The things I added to the ideas of my colleague:
 
 More information about the functionality on the MH-ET LIVE ESP32 MiniKit can be found here: [ESP32](ESP32)
 
-More information about which pin is used for which functionality you can have a look at the [Pinmapping scheme](/Joennuh/Dice-Tower/blob/master/Dice-Tower/idea_for_menu.txt).
+More information about which pin is used for which functionality you can have a look at the [Pinmapping scheme](/Joennuh/Dice-Tower/blob/master/Dice-Tower/pinmapping.md).
 
-Below is a photo of the 2 compatible Arduino boards. Click the photo to view a enlarged version of the photo.
-
-[![Compatible arduino_boards](img/thumb_compatible_arduino_boards.jpg)](img/compatible_arduino_boards.jpg)
-
-On the left you see the Wemos D1 mini and on the right the MH-ET LIVE MiniKit ESP32.
+An overview of the menu on the ESP32 version can be found in the [idea_for_menu.txt file in the repository](/Joennuh/Dice-Tower/blob/master/Dice-Tower/idea_for_menu.txt).
 
 ## Where to start
 
