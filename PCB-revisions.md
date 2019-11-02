@@ -10,7 +10,7 @@ The PCB designs can be found on [EasyEDA](https://easyeda.com): <https://easyeda
 
 ### Rev 006
 
-** November 2nd, 2019**
+**November 2nd, 2019**
 
 * Mainboard:
 	* `CFG_LED` and `PWR_LED` to close to the edge of the board. Positioned them correctly on the board.
