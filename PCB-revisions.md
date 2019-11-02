@@ -15,9 +15,13 @@ _November 2nd, 2019_
 * Mainboard:
 	* `CFG_LED` and `PWR_LED` to close to the edge of the board. Positioned them correctly on the board.
 	* Unclear marking for bent leds. Found better marking for bent  / 90 degrees angled 5mm led.
+	* Added markings and texts for the double row header (2 x 32) for all leds so that you also will be able to see on the backside which wire belongs to which led / function.
+	* Add markings for better recognition which exact pins of the development board pins belongs to the Wemos D1 mini / Wemos D1 mini pro.
+	* Added document information to redirect people to the Github Wiki for more information on how to solder the PCB.
 * Display module board:
 	* Little bit to width for the intended enclosure. Made the board a little bit smaller.
 	* Tried to center the display module port a little bit better.
+	* Added document information to redirect people to the Github Wiki for more information on how to solder the PCB.
 	
 ### Rev 005
 
