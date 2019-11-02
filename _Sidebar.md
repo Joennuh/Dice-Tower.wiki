@@ -3,6 +3,7 @@
 
 ## PCB
 - [PCB](PCB)
+	- [PCB revisions](PCB-revisions)
 - [PCB soldering guide](PCB-soldering-guide)
 	- [Components](Components)
 	- [Tools](Tools)
