@@ -10,7 +10,7 @@ The PCB designs can be found on [EasyEDA](https://easyeda.com): <https://easyeda
 
 ### Rev 006
 
-**November 2nd, 2019**
+_November 2nd, 2019_
 
 * Mainboard:
 	* `CFG_LED` and `PWR_LED` to close to the edge of the board. Positioned them correctly on the board.
@@ -21,16 +21,16 @@ The PCB designs can be found on [EasyEDA](https://easyeda.com): <https://easyeda
 	
 ### Rev 005
 
-**October 19th, 2019**
+_October 19th, 2019_
 
 * Fixed incorrect order of pins for display module connector.
 
 ### Rev 004
 
-**October 18th, 2019**
+_October 18th, 2019_
 
 * First public revision.
 
 ### Rev 001 - 003
 
-Testing revisions. Never made public.
+* Testing revisions. Never made public.
