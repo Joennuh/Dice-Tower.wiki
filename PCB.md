@@ -4,15 +4,17 @@ Ofcourse you can build your own prototype on a prototype board but if you want t
 
 I created a PCB design on [EasyEDA](https://www.easyeda.com): <https://easyeda.com/Joennuh/Dice-Tower> From EasyEDA you can easily export the Gerber files directly to PCB manufacturer [JLCPCB](https://www.jlcpcb.com) without the need of downloading and uploading the Gerber files. At JLCPCB you can already order 5 copies of 1 PCB design for only $2,=. That is quite neat. For the PCB's I designed you pay around $6,= in total (shipping costs not included). EasyEDA nor JLCPCB don't sponsor me and the links to them aren't affiliate links. I'm just an enthousiast about these websites.
 
+Don't forget to switch to the latest revision with teh latest improvements! To check which revision is the newest and what the improvements per revision are go to the [PCB revisions page](PCB-revisions).
+
 The name "The BIG Site" on the PCB designs is a kind of pseudonym and [website](https://www.thebigsite.nl "Website in Dutch!") I use for working on websites and electronics.
 
 ## Main PCB
 
 ### Front
-![Front side of the main PCB](img/PCB/PCB_v1_rev_005_main_front.jpg)
+![Front side of the main PCB](img/PCB/PCB_v1_rev_006_main_front.jpg)
 
 ### Back
-![Back side of the main PCB](img/PCB/PCB_v1_rev_005_main_back.jpg)
+![Back side of the main PCB](img/PCB/PCB_v1_rev_006_main_back.jpg)
 
 ### Materials to match with the PCB
 
@@ -85,7 +87,7 @@ When you use a button or any other electrical object that can short a circuit yo
 #### Header pins
 On the left side of the main PCB you can solder the wires of the leds directly to the PCB and thus you only need a double row 2 x 3 male header to populate the connections for the trigger pin and power. I think single row male pin headers are more easily to break and so you can decide to use 2 single rows 1 x 3 male headers. Ofcourse you can decide to solder dupont connectors to the led wires and attached that to male pin headers of the main PCB. In that case you'll need 1 double row 2 x 32 male header or 2 single row 1x 32 male headers.
 
-For the Wemos D1 Mini / MH-ET LIVE ESP32 MiniKit it is advisable to use 2 double rows 2 x 10 female headers or 4 single row 1 x 10 female headers. On the Wemos D1 mini you can solder the default male pin headers delivered with your Wemos D1 mini (2 single rows 1 x 8 male header). On the MH-ET LIVE ESP32 MiniKit I would advice to solder 2 double rows 2 x 10 male headers.
+For the Wemos D1 Mini / MH-ET LIVE ESP32 MiniKit you need 2 double rows 2 x 10 female headers or 4 single row 1 x 10 female headers. On the Wemos D1 mini you can solder the default male pin headers delivered with your Wemos D1 mini (2 single rows 1 x 8 male header) on `TX` to `VCC / 5V` and on `RST` to `3V3`. I advise you to always solder 2 double rows 2 x 10 male headers. In this way you can always switch between a Wemos D1 mini, Wemos D1 mini pro and MH-ET LIVE ESP32 MiniKit.
 
 #### Display module port
 This is a serial connector, type DB9. If you use a Wemos D1 mini or when you do not plan to use the display module you can leave tthis unpopulated. Elsewhise this port is meant to connect the display module to through a serial cable.
@@ -95,10 +97,12 @@ This is a serial connector, type DB9. If you use a Wemos D1 mini or when you do 
 ## Display module PCB
 
 ### Front
-![Front side of the main PCB](img/PCB/PCB_v1_rev_005_display_module_front.jpg)
+![Front side of the main PCB](img/PCB/PCB_v1_rev_006_display_module_front.jpg)
 
 ### Back
-![Back side of the main PCB](img/PCB/PCB_v1_rev_005_display_module_back.jpg)
+![Back side of the main PCB](img/PCB/PCB_v1_rev_006_display_module_back.jpg)
+
+The display module PCB is designed to fit on the bottom plate of a 100 x 60 x 25 mm default enclosure like this one: <https://www.aliexpress.com/item/32915615354.html>
 
 ### Materials to match with the PCB
 
